@@ -1,0 +1,22 @@
+    interface ethernet-1/2 {
+        neighbor 1A:73:07:FF:00:00 {
+            system-name spine-p1
+        }
+    }
+    interface mgmt0 {
+        neighbor 1A:3D:02:FF:00:00 {
+            system-name leaf-b-p0
+        }
+        neighbor 1A:69:03:FF:00:00 {
+            system-name leaf-b-p1
+        }
+        neighbor 1A:73:07:FF:00:00 {
+            system-name spine-p1
+        }
+        neighbor 1A:B4:06:FF:00:00 {
+            system-name spine-p0
+        }
+        neighbor 1A:E1:00:FF:00:00 {
+            system-name leaf-a-p0
+        }
+    }

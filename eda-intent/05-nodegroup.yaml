@@ -1,0 +1,14 @@
+apiVersion: aaa.eda.nokia.com/v1
+kind: NodeGroup
+metadata:
+  name: sudo
+  namespace: clab-mrc-srv6-2plane
+spec:
+  rules: []
+  services:
+    - GNMI
+    - CLI
+    - NETCONF
+    - GNOI
+    - GNSI
+  superuser: true

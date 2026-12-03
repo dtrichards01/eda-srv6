@@ -1,0 +1,14 @@
+# k8s Namespace + EDA Namespace. Apply first.
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: clab-mrc-srv6-2plane
+---
+apiVersion: core.eda.nokia.com/v1
+kind: Namespace
+metadata:
+  name: clab-mrc-srv6-2plane
+  namespace: eda-system
+spec:
+  description: Brownfield mrc-srv6-2p-v42 — 2-plane static SRv6 uSID, 6x 7220 IXR-H5-64O, SRL 26.7.2, Configlet takeover

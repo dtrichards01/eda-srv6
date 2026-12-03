@@ -1,0 +1,76 @@
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-a-p0-e1-2-spine-p0-e1-1
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    eda.nokia.com/role: interSwitch
+spec:
+  links:
+    - type: interSwitch
+      local:
+        node: leaf-a-p0
+        interface: ethernet-1-2
+        interfaceResource: leaf-a-p0-ethernet-1-2
+      remote:
+        node: spine-p0
+        interface: ethernet-1-1
+        interfaceResource: spine-p0-ethernet-1-1
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: spine-p0-e1-2-leaf-b-p0-e1-2
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    eda.nokia.com/role: interSwitch
+spec:
+  links:
+    - type: interSwitch
+      local:
+        node: spine-p0
+        interface: ethernet-1-2
+        interfaceResource: spine-p0-ethernet-1-2
+      remote:
+        node: leaf-b-p0
+        interface: ethernet-1-2
+        interfaceResource: leaf-b-p0-ethernet-1-2
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-a-p1-e1-2-spine-p1-e1-1
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    eda.nokia.com/role: interSwitch
+spec:
+  links:
+    - type: interSwitch
+      local:
+        node: leaf-a-p1
+        interface: ethernet-1-2
+        interfaceResource: leaf-a-p1-ethernet-1-2
+      remote:
+        node: spine-p1
+        interface: ethernet-1-1
+        interfaceResource: spine-p1-ethernet-1-1
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: spine-p1-e1-2-leaf-b-p1-e1-2
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    eda.nokia.com/role: interSwitch
+spec:
+  links:
+    - type: interSwitch
+      local:
+        node: spine-p1
+        interface: ethernet-1-2
+        interfaceResource: spine-p1-ethernet-1-2
+      remote:
+        node: leaf-b-p1
+        interface: ethernet-1-2
+        interfaceResource: leaf-b-p1-ethernet-1-2

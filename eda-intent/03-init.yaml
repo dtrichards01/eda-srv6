@@ -1,0 +1,14 @@
+# mgmt gateway is the host bridge br-5d0df6ebb6bd (mrc-srv6-v42-mgmt).
+apiVersion: bootstrap.eda.nokia.com/v1
+kind: Init
+metadata:
+  name: init-base
+  namespace: clab-mrc-srv6-2plane
+spec:
+  commitSave: true
+  mgmt:
+    staticRoutes:
+      - nextHop: 172.31.42.1
+        prefix: 0.0.0.0/0
+  nodeSelectors:
+    - containerlab=managedSrl

@@ -1,0 +1,59 @@
+apiVersion: config.eda.nokia.com/v1
+kind: Configlet
+metadata:
+  name: bf-leaf-a-p0-interface
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    eda.nokia.com/brownfield: "true"
+    eda.nokia.com/os: srl
+    eda.nokia.com/node: leaf-a-p0
+spec:
+  operatingSystem: srl
+  priority: 50
+  endpointSelectors:
+    - eda.nokia.com/brownfield-node=leaf-a-p0
+  configs:
+    - path: .interface{.name=="ethernet-1/1"}
+      operation: Update
+      config: |
+        {
+          "name": "ethernet-1/1",
+          "description": "to nic-a eth1",
+          "admin-state": "enable",
+          "subinterface": [
+            {
+              "index": 0,
+              "admin-state": "enable",
+              "ipv6": {
+                "admin-state": "enable",
+                "address": [
+                  {
+                    "ip-prefix": "2001:db8:0:10::2/64"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+    - path: .interface{.name=="ethernet-1/2"}
+      operation: Update
+      config: |
+        {
+          "name": "ethernet-1/2",
+          "description": "to spine-p0 ethernet-1/1",
+          "admin-state": "enable",
+          "subinterface": [
+            {
+              "index": 0,
+              "admin-state": "enable",
+              "ipv6": {
+                "admin-state": "enable",
+                "address": [
+                  {
+                    "ip-prefix": "2001:db8:0:20::1/64"
+                  }
+                ]
+              }
+            }
+          ]
+        }

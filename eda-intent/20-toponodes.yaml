@@ -1,0 +1,121 @@
+# Do not set spec.onBoarded — Certz must still run via :50052, then NPP :57410.
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoNode
+metadata:
+  name: leaf-a-p0
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    containerlab: managedSrl
+    eda.nokia.com/role: leaf
+    eda.nokia.com/security-profile: managed
+    eda.nokia.com/brownfield-node: leaf-a-p0
+    eda.nokia.com/plane: p0
+    role: leaf
+spec:
+  nodeProfile: mrc-srlinux-26.7.2
+  operatingSystem: srl
+  platform: 7220 IXR-H5-64O
+  productionAddress:
+    ipv4: 172.31.42.11/24
+  version: 26.7.2
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoNode
+metadata:
+  name: spine-p0
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    containerlab: managedSrl
+    eda.nokia.com/role: spine
+    eda.nokia.com/security-profile: managed
+    eda.nokia.com/brownfield-node: spine-p0
+    eda.nokia.com/plane: p0
+    role: spine
+spec:
+  nodeProfile: mrc-srlinux-26.7.2
+  operatingSystem: srl
+  platform: 7220 IXR-H5-64O
+  productionAddress:
+    ipv4: 172.31.42.12/24
+  version: 26.7.2
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoNode
+metadata:
+  name: leaf-b-p0
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    containerlab: managedSrl
+    eda.nokia.com/role: leaf
+    eda.nokia.com/security-profile: managed
+    eda.nokia.com/brownfield-node: leaf-b-p0
+    eda.nokia.com/plane: p0
+    role: leaf
+spec:
+  nodeProfile: mrc-srlinux-26.7.2
+  operatingSystem: srl
+  platform: 7220 IXR-H5-64O
+  productionAddress:
+    ipv4: 172.31.42.13/24
+  version: 26.7.2
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoNode
+metadata:
+  name: leaf-a-p1
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    containerlab: managedSrl
+    eda.nokia.com/role: leaf
+    eda.nokia.com/security-profile: managed
+    eda.nokia.com/brownfield-node: leaf-a-p1
+    eda.nokia.com/plane: p1
+    role: leaf
+spec:
+  nodeProfile: mrc-srlinux-26.7.2
+  operatingSystem: srl
+  platform: 7220 IXR-H5-64O
+  productionAddress:
+    ipv4: 172.31.42.21/24
+  version: 26.7.2
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoNode
+metadata:
+  name: spine-p1
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    containerlab: managedSrl
+    eda.nokia.com/role: spine
+    eda.nokia.com/security-profile: managed
+    eda.nokia.com/brownfield-node: spine-p1
+    eda.nokia.com/plane: p1
+    role: spine
+spec:
+  nodeProfile: mrc-srlinux-26.7.2
+  operatingSystem: srl
+  platform: 7220 IXR-H5-64O
+  productionAddress:
+    ipv4: 172.31.42.22/24
+  version: 26.7.2
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoNode
+metadata:
+  name: leaf-b-p1
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    containerlab: managedSrl
+    eda.nokia.com/role: leaf
+    eda.nokia.com/security-profile: managed
+    eda.nokia.com/brownfield-node: leaf-b-p1
+    eda.nokia.com/plane: p1
+    role: leaf
+spec:
+  nodeProfile: mrc-srlinux-26.7.2
+  operatingSystem: srl
+  platform: 7220 IXR-H5-64O
+  productionAddress:
+    ipv4: 172.31.42.23/24
+  version: 26.7.2

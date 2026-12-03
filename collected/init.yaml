@@ -1,0 +1,40 @@
+apiVersion: v1
+items:
+- apiVersion: bootstrap.eda.nokia.com/v1
+  kind: Init
+  metadata:
+    creationTimestamp: "2026-09-17T15:37:04Z"
+    generation: 2
+    name: init-base
+    namespace: clab-ai-topo-multi-plane
+    resourceVersion: "12068"
+    uid: 9208aa94-6bb6-43c8-b7f8-5593f68a848a
+  spec:
+    commitSave: true
+    mgmt:
+      staticRoutes:
+      - nextHop: 172.65.10.1
+        prefix: 0.0.0.0/0
+    nodeSelectors:
+    - containerlab=managedSrl
+    - containerlab=managedSros
+- apiVersion: bootstrap.eda.nokia.com/v1
+  kind: Init
+  metadata:
+    creationTimestamp: "2026-09-17T15:37:12Z"
+    generation: 1
+    name: init-base-ceos
+    namespace: clab-ai-topo-multi-plane
+    resourceVersion: "12069"
+    uid: a75a6da7-a58e-4f47-93bf-36d3bd700f8f
+  spec:
+    commitSave: true
+    mgmt:
+      staticRoutes:
+      - nextHop: 172.65.10.1
+        prefix: 0.0.0.0/0
+    nodeSelectors:
+    - containerlab=managedEos
+kind: List
+metadata:
+  resourceVersion: ""

@@ -1,0 +1,23 @@
+apiVersion: v1
+items:
+- apiVersion: aaa.eda.nokia.com/v1
+  kind: NodeGroup
+  metadata:
+    creationTimestamp: "2026-09-17T15:37:04Z"
+    generation: 2
+    name: sudo
+    namespace: clab-ai-topo-multi-plane
+    resourceVersion: "12099"
+    uid: 7a7712cd-0720-41d8-af20-81e3829aa202
+  spec:
+    rules: []
+    services:
+    - GNMI
+    - CLI
+    - NETCONF
+    - GNOI
+    - GNSI
+    superuser: true
+kind: List
+metadata:
+  resourceVersion: ""

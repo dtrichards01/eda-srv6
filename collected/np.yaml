@@ -1,0 +1,27 @@
+apiVersion: core.eda.nokia.com/v1
+kind: NodeProfile
+metadata:
+  creationTimestamp: "2026-09-17T15:37:25Z"
+  generation: 2
+  name: ai-topo-multi-plane-srlinux-26.3.1
+  namespace: clab-ai-topo-multi-plane
+  resourceVersion: "4211945"
+  uid: 596604da-fa08-4dc4-b40f-a89bd29ac752
+spec:
+  annotate: true
+  containerImage: ghcr.io/nokia/srlinux:26.7.2
+  imagePullSecret: core
+  images:
+  - image: fake.bin
+    imageMd5: fake.bin.md5
+  license: cx-srl-26-7-2-ghcr-license
+  llmDb: https://eda-asvr.eda-system.svc/eda-system/llm-dbs/llm-db-srlinux-ghcr-26.7.2/llm-embeddings-srl-26-7-2.tar.gz
+  nodeUser: admin
+  onboardingPassword: NokiaSrl1!
+  onboardingUsername: admin
+  operatingSystem: srl
+  port: 57410
+  version: 26.7.2
+  versionMatch: v26\.7\.2.*
+  versionPath: .system.information.version
+  yang: https://eda-asvr.eda-system.svc/eda-system/clab-schemaprofiles/clab-srlinux-26.7.2/srlinux-26.7.2.zip

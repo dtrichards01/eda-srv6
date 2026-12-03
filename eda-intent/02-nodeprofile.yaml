@@ -1,0 +1,25 @@
+# Same 26.7.2 artifacts as clab-ai-topo-multi-plane (H5-64O). Lab image tag is 26.7.2-519.
+# port 57410 is NPP after Certz; bootstrap uses eda-discovery :50052.
+apiVersion: core.eda.nokia.com/v1
+kind: NodeProfile
+metadata:
+  name: mrc-srlinux-26.7.2
+  namespace: clab-mrc-srv6-2plane
+spec:
+  annotate: true
+  containerImage: ghcr.io/nokia/srlinux:26.7.2-519
+  imagePullSecret: core
+  images:
+    - image: fake.bin
+      imageMd5: fake.bin.md5
+  license: cx-srl-26-7-2-ghcr-license
+  llmDb: https://eda-asvr.eda-system.svc/eda-system/llm-dbs/llm-db-srlinux-ghcr-26.7.2/llm-embeddings-srl-26-7-2.tar.gz
+  nodeUser: admin
+  onboardingPassword: NokiaSrl1!
+  onboardingUsername: admin
+  operatingSystem: srl
+  port: 57410
+  version: 26.7.2
+  versionMatch: v26\.7\.2.*
+  versionPath: .system.information.version
+  yang: https://eda-asvr.eda-system.svc/eda-system/clab-schemaprofiles/clab-srlinux-26.7.2/srlinux-26.7.2.zip

@@ -1,0 +1,253 @@
+# ISL and NIC-facing ports. Untagged subinterface 0 IPv6 is in the interface Configlets.
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-a-p0-ethernet-1-2
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    eda.nokia.com/role: interSwitch
+spec:
+  description: "to spine-p0 ethernet-1/1"
+  enabled: true
+  encapType: "Null"
+  ethernet:
+    stormControl:
+      enabled: false
+  lldp: true
+  members:
+    - enabled: true
+      interface: ethernet-1-2
+      node: leaf-a-p0
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: spine-p0-ethernet-1-1
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    eda.nokia.com/role: interSwitch
+spec:
+  description: "to leaf-a-p0 ethernet-1/2"
+  enabled: true
+  encapType: "Null"
+  ethernet:
+    stormControl:
+      enabled: false
+  lldp: true
+  members:
+    - enabled: true
+      interface: ethernet-1-1
+      node: spine-p0
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: spine-p0-ethernet-1-2
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    eda.nokia.com/role: interSwitch
+spec:
+  description: "to leaf-b-p0 ethernet-1/2"
+  enabled: true
+  encapType: "Null"
+  ethernet:
+    stormControl:
+      enabled: false
+  lldp: true
+  members:
+    - enabled: true
+      interface: ethernet-1-2
+      node: spine-p0
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-b-p0-ethernet-1-2
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    eda.nokia.com/role: interSwitch
+spec:
+  description: "to spine-p0 ethernet-1/2"
+  enabled: true
+  encapType: "Null"
+  ethernet:
+    stormControl:
+      enabled: false
+  lldp: true
+  members:
+    - enabled: true
+      interface: ethernet-1-2
+      node: leaf-b-p0
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-a-p1-ethernet-1-2
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    eda.nokia.com/role: interSwitch
+spec:
+  description: "to spine-p1 ethernet-1/1"
+  enabled: true
+  encapType: "Null"
+  ethernet:
+    stormControl:
+      enabled: false
+  lldp: true
+  members:
+    - enabled: true
+      interface: ethernet-1-2
+      node: leaf-a-p1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: spine-p1-ethernet-1-1
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    eda.nokia.com/role: interSwitch
+spec:
+  description: "to leaf-a-p1 ethernet-1/2"
+  enabled: true
+  encapType: "Null"
+  ethernet:
+    stormControl:
+      enabled: false
+  lldp: true
+  members:
+    - enabled: true
+      interface: ethernet-1-1
+      node: spine-p1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: spine-p1-ethernet-1-2
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    eda.nokia.com/role: interSwitch
+spec:
+  description: "to leaf-b-p1 ethernet-1/2"
+  enabled: true
+  encapType: "Null"
+  ethernet:
+    stormControl:
+      enabled: false
+  lldp: true
+  members:
+    - enabled: true
+      interface: ethernet-1-2
+      node: spine-p1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-b-p1-ethernet-1-2
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    eda.nokia.com/role: interSwitch
+spec:
+  description: "to spine-p1 ethernet-1/2"
+  enabled: true
+  encapType: "Null"
+  ethernet:
+    stormControl:
+      enabled: false
+  lldp: true
+  members:
+    - enabled: true
+      interface: ethernet-1-2
+      node: leaf-b-p1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-a-p0-ethernet-1-1
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  description: "to nic-a eth1"
+  enabled: true
+  encapType: "Null"
+  ethernet:
+    stormControl:
+      enabled: false
+  lldp: true
+  members:
+    - enabled: true
+      interface: ethernet-1-1
+      node: leaf-a-p0
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-b-p0-ethernet-1-1
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  description: "to nic-b eth1"
+  enabled: true
+  encapType: "Null"
+  ethernet:
+    stormControl:
+      enabled: false
+  lldp: true
+  members:
+    - enabled: true
+      interface: ethernet-1-1
+      node: leaf-b-p0
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-a-p1-ethernet-1-1
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  description: "to nic-a eth2"
+  enabled: true
+  encapType: "Null"
+  ethernet:
+    stormControl:
+      enabled: false
+  lldp: true
+  members:
+    - enabled: true
+      interface: ethernet-1-1
+      node: leaf-a-p1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-b-p1-ethernet-1-1
+  namespace: clab-mrc-srv6-2plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  description: "to nic-b eth2"
+  enabled: true
+  encapType: "Null"
+  ethernet:
+    stormControl:
+      enabled: false
+  lldp: true
+  members:
+    - enabled: true
+      interface: ethernet-1-1
+      node: leaf-b-p1
+  type: Interface
